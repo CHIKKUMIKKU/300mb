@@ -24,9 +24,9 @@ jobs:
         run: |
           if [ -f Snagly-Android-Repo.zip ]; then
             unzip -o Snagly-Android-Repo.zip -d project
-            cd project && gradle assembleDebug --no-daemon
+            cd project && gradle assembleDebug --no-daemon --stacktrace
           else
-            gradle assembleDebug --no-daemon
+            gradle assembleDebug --no-daemon --stacktrace
           fi
       - name: Collect Snagly Universal APK
         run: |
